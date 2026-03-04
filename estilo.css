@@ -1,0 +1,112 @@
+/* Reset básico */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f2f2;
+}
+
+/* Encabezado */
+header {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Contenedor principal */
+.main-container {
+    display: flex;
+}
+
+/* Menú lateral */
+nav {
+    width: 250px;
+    background: #ddd;
+    padding: 20px;
+}
+
+/* Lista del menú */
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    margin: 10px 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e74c3c;
+}
+
+/* Contenido principal */
+article {
+    flex: 1;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Tabla de imágenes */
+table {
+    width: 100%;
+    margin-top: 20px;
+}
+
+td {
+    padding: 10px;
+}
+
+/* Imágenes */
+img {
+    width: 200px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+img:hover {
+    transform: scale(1.1);
+}
+
+/* Secciones de películas */
+section {
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+/* Videos */
+video {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* Botones */
+.boton {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 15px;
+    background: #e74c3c;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.boton:hover {
+    background: #c0392b;
+}
+
+/* Scroll suave para categorías */
+html {
+    scroll-behavior: smooth;
+}
